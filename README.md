@@ -9,7 +9,8 @@ QMQ 支持搜索 QQ 音乐、浏览榜单和歌单、播放音乐、查看同步
 | 版本 | 下载文件 | 系统要求与启动方式 |
 | --- | --- | --- |
 | Android | `QMQ-版本号-arm64.apk` | Android 7.0 或更新版本，ARM64 设备。下载 APK 后安装，升级时可直接覆盖安装。 |
-| Windows | `QMQ-版本号-desktop.zip` | 安装 Node.js 22.18 或更新版本，解压后运行 `Start-QMQ.bat`。 |
+| Windows x64（推荐） | `QMQ-版本号-windows-x64.zip` | 内置 Node.js，完整解压后双击 `Start-QMQ.bat`。 |
+| Windows（需 Node.js） | `QMQ-版本号-desktop.zip` | 安装 Node.js 22.18 或更新版本，解压后运行 `Start-QMQ.bat`。 |
 | 单文件 HTML | `QMQ-版本号.html` | 用浏览器打开即可体验离线演示。在线播放和下载需要启动本地 QMQ 服务。 |
 
 请在发布页底部的 **Assets** 中选择上表对应的文件。
